@@ -57,8 +57,7 @@ I build things that mix hardware and software: embedded boards, operating system
 ## `>> STATS`
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mahdy0000&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=FF2E97&icon_color=00F0FF&text_color=C9B8FF" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahdy0000&layout=compact&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=FF2E97&text_color=C9B8FF" alt="Top languages"/>
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mahdy0000&theme=synthwave" alt="Contribution summary"/>
 </p>
 
 <p align="center">
