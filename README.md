@@ -40,6 +40,8 @@ I build things that mix hardware and software: embedded boards, operating system
 | [QuotaManager](https://github.com/Mahdy0000/QuotaManager) | Splits one metered internet bundle fairly between everyone at home. |
 | [University-Data-Management](https://github.com/Mahdy0000/University-Data-Management) | JavaFX desktop app for managing students, professors, courses and departments. |
 | [laptop-to-server-](https://github.com/Mahdy0000/laptop-to-server-) | Step-by-step guide to turn an old laptop into a Linux server. |
+| [last-archive](https://github.com/Mahdy0000/last-archive) | Local-first search and archival engine for semantic search over your own documents, built on RAG, in Go. |
+| [SPIDER](https://github.com/Mahdy0000/SPIDER) | Local-LLM (Ollama) defensive code security reviewer: SAST with OWASP Top 10 mapping. |
 
 ## `>> IN_PROGRESS`
 
