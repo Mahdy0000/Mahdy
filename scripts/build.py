@@ -92,7 +92,7 @@ for r in feat:
     tl = "".join(f'<text x="24" y="{76+i*21}" {SANS} font-size="14" fill="#f4f1ff">{esc(l)}</text>' for i, l in enumerate(desc))
     w(f"card-{r['name'].lower()}.svg", f'<svg xmlns="http://www.w3.org/2000/svg" width="490" height="190" viewBox="0 0 490 190"><rect x="1" y="1" width="488" height="188" rx="16" fill="#0d1030" {BORDER} stroke-width="1.5"/><text x="24" y="42" {SANS} font-size="20" font-weight="800" fill="{MINT}">{esc(r["name"])}</text>{tl}<circle cx="32" cy="160" r="6" fill="{lc}"/><text x="46" y="165" {MONO} font-size="13" fill="#a9b4ff">{esc(r["language"] or "")}  ·  ★ {r["stargazers_count"]}</text></svg>')
 # ---------- project map ----------
-cand = [r for r in own if r["language"] and (r["description"] or "").strip() and r["name"] not in CFG["map_exclude"]]
+cand = [r for r in own if r["language"] and (r["description"] or "").strip() and r["name"] not in CFG["map_exclude"] and r["name"].lower() != U.lower()]
 cand.sort(key=lambda r: -r["stargazers_count"])
 CX, CY, W, H = 500, 380, 1000, 700
 pos = {}
@@ -115,10 +115,10 @@ for r in cand:
 w("map.svg", f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><defs><clipPath id="av"><circle cx="{CX}" cy="{CY}" r="40"/></clipPath></defs><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="28" fill="#070b1e" {BORDER} stroke-width="2"/><text x="40" y="46" {MONO} font-size="13" letter-spacing="3" fill="{MINT}">PROJECT MAP</text><text x="40" y="84" {SANS} font-size="32" font-weight="800" fill="#f4f1ff">Everything I build, and how it connects</text><text x="40" y="110" {SANS} font-size="15" fill="#a9b4ff">Size is stars. Lines join projects that share a language. Original repos only, no forks.</text>{"".join(ed)}<circle cx="{CX}" cy="{CY}" r="44" fill="#0d1030" stroke="{TEAL}" stroke-width="2"/><image href="data:image/jpeg;base64,{av}" x="{CX-40}" y="{CY-40}" width="80" height="80" clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>{"".join(nd)}</svg>')
 langs = {}
 for r in cand: langs[r["language"]] = langs.get(r["language"], 0) + 1
-x, lg = 24, []
+x, lg = 30, []
 for k, v in sorted(langs.items(), key=lambda kv: -kv[1]):
     lg.append(f'<circle cx="{x+8}" cy="23" r="8" fill="{LANGCOL.get(k,"#888")}"/><text x="{x+24}" y="28" {MONO} font-size="14" fill="#f4f1ff">{k} · {v}</text>'); x += 60 + 10 * len(k)
-w("legend.svg", f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="46" viewBox="0 0 1000 46">{"".join(lg)}</svg>')
+w("legend.svg", f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="46" viewBox="0 0 1000 46"><rect x="1" y="1" width="998" height="44" rx="14" fill="#070b1e" {BORDER} stroke-width="1.5"/>{"".join(lg)}</svg>')
 
 def badge(fn, text, col):
     wd = 28 + 11 * len(text)
