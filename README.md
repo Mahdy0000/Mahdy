@@ -47,7 +47,7 @@ const mahdy0000: Developer = {
 ## 🏆 Beyond the Code
 
 - 🥇 **AFRICA RESQ**: 1st place, AI for All Regional Hackathon (African Union Commission, Sept 2026). I was hardware lead.
-- 🧠 **Profile signal:** 1290 contributions in the last year
+- 🧠 **Profile signal:** 1461 contributions in the last year
 - 🚀 **Builder energy:** 17 public repositories, 12 of them original
 - 🎓 **Certificates:** MathWorks MATLAB, SOLIDWORKS, ICDL (instructor), Anthropic (Skilljar)
 
